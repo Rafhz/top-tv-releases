@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.apk",
-  "notes": "Visual novo: canais começam a tocar ao abrir a aba, player com novos controles, pesquisa com Top 10 e página de séries com episódios e abas.",
+  "versionCode": 112,
+  "versionName": "1.6.12",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.12.apk",
+  "notes": "Visual novo com canais que tocam ao abrir, novos controles do player, pesquisa com Top 10 e página de séries.",
   "force": false
 }

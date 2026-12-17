@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.4.apk",
-  "notes": "Cada conta carrega só o conteúdo do próprio servidor. Player e listas mais estáveis quando a internet oscila.",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.5.apk",
+  "notes": "Tela Canais de TV de cara nova: lista mais limpa, tempo restante, barra do programa e painel com a programação.",
   "force": false
 }

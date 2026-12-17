@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.5.apk",
-  "notes": "Tela Canais de TV de cara nova: lista mais limpa, tempo restante, barra do programa e painel com a programação.",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.apk",
+  "notes": "Visual novo: canais começam a tocar ao abrir a aba, player com novos controles, pesquisa com Top 10 e página de séries com episódios e abas.",
   "force": false
 }

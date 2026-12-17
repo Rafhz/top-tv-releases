@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.2.apk",
-  "notes": "Corrige o login que recusava contas válidas.",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.3.apk",
+  "notes": "Entrada nos servidores que só liberam a lista de canais, e um servidor novo.",
   "force": false
 }

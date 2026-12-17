@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.3.apk",
-  "notes": "Entrada nos servidores que só liberam a lista de canais, e um servidor novo.",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.4.apk",
+  "notes": "Cada conta carrega só o conteúdo do próprio servidor. Player e listas mais estáveis quando a internet oscila.",
   "force": false
 }

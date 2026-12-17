@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "1.6.12",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.12.apk",
-  "notes": "Visual novo com canais que tocam ao abrir, novos controles do player, pesquisa com Top 10 e página de séries.",
+  "versionCode": 114,
+  "versionName": "1.6.14",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.14.apk",
+  "notes": "Entrada mais simples: o app monta sua lista com usuário e senha automaticamente.",
   "force": false
 }

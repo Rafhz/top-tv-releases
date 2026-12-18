@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "1.6.17",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.17.apk",
-  "notes": "O app agora entra sempre no servidor certo da sua conta.",
+  "versionCode": 118,
+  "versionName": "1.6.18",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.18.apk",
+  "notes": "O app agora usa só os servidores oficiais, com o conteúdo certo da sua conta.",
   "force": false
 }

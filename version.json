@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "1.6.22",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.22.apk",
-  "notes": "Conexão com o servidor atualizada.",
+  "versionCode": 123,
+  "versionName": "1.6.23",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.23.apk",
+  "notes": "Entrada mais rápida e mensagens mais claras quando o servidor não responde.",
   "force": false
 }

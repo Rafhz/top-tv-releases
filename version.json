@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "1.6.19",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.19.apk",
-  "notes": "Melhorias na conexão e na tela de Perfil.",
+  "versionCode": 120,
+  "versionName": "1.6.20",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.20.apk",
+  "notes": "Melhorias na conexão com o servidor.",
   "force": false
 }

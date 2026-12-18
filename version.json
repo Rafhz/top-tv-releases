@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "1.6.23",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.23.apk",
-  "notes": "Entrada mais rápida e mensagens mais claras quando o servidor não responde.",
+  "versionCode": 124,
+  "versionName": "1.6.24",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.24.apk",
+  "notes": "Cartões No Ar da tela de início menores.",
   "force": false
 }

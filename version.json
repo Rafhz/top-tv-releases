@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "1.6.15",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.15.apk",
-  "notes": "Conexão com os servidores atualizada.",
+  "versionCode": 116,
+  "versionName": "1.6.16",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.16.apk",
+  "notes": "O aviso de atualização volta a aparecer, e você pode procurar atualização na tela de entrada ou no Perfil.",
   "force": false
 }

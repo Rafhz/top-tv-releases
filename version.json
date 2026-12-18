@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "1.6.14",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.14.apk",
-  "notes": "Entrada mais simples: o app monta sua lista com usuário e senha automaticamente.",
+  "versionCode": 115,
+  "versionName": "1.6.15",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.15.apk",
+  "notes": "Conexão com os servidores atualizada.",
   "force": false
 }

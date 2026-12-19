@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "1.6.46",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.46.apk",
-  "notes": "Entre com usuário e senha, sem código ou autorização. Os servidores são atualizados ao abrir o Top TV.",
+  "versionCode": 147,
+  "versionName": "1.6.47",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.47.apk",
+  "notes": "Abertura animada, início em preto com destaques em azul e barra inferior mais compacta. Carregamento antecipado das capas, pesquisa otimizada e navegação mais rápida entre abas.",
   "force": false,
-  "sha256": "a2a1fbadcf8aeb4f572c98efe68672231c2ae2047c0718896aaa7037d044999a"
+  "sha256": "a4ddd3a7c781fb411f4e6cd39645422241e985ace135f082fc2937aa58b046df"
 }

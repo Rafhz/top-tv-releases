@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "1.6.25",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.25.apk",
-  "notes": "Canais 4K e Full HD em destaque na tela de início.",
+  "versionCode": 144,
+  "versionName": "1.6.44",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.44.apk",
+  "notes": "Nova tela de série com visual novo, progresso nos episódios, transição mais suave e app mais rápido. Também corrige o fechamento no login e na pesquisa e melhora o player ao vivo e os canais.",
   "force": false
 }

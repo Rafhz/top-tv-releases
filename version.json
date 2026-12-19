@@ -1,7 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "1.6.44",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.44.apk",
-  "notes": "Nova tela de série com visual novo, progresso nos episódios, transição mais suave e app mais rápido. Também corrige o fechamento no login e na pesquisa e melhora o player ao vivo e os canais.",
-  "force": false
+  "versionCode": 145,
+  "versionName": "1.6.45",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.45.apk",
+  "notes": "Autorize seu aparelho na primeira abertura. O Top TV busca os servidores disponíveis ao abrir e tenta as reservas em caso de falha. O login continua com usuário e senha.",
+  "force": false,
+  "sha256": "f9aa05b7dcc8e4fe099fbb045b40371094ccb2fa40c8c1633fde90091b036455"
 }

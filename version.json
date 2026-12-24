@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "1.6.47",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.6.47.apk",
-  "notes": "Abertura animada, início em preto com destaques em azul e barra inferior mais compacta. Carregamento antecipado das capas, pesquisa otimizada e navegação mais rápida entre abas.",
+  "versionCode": 148,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.0.apk",
+  "notes": "Novo ícone, perfil renovado e destaques que carregam mais rápido. Filmes e séries agora têm capas nos Favoritos e avanço por toque duplo. Você também pode transmitir para TVs compatíveis.",
   "force": false,
-  "sha256": "a4ddd3a7c781fb411f4e6cd39645422241e985ace135f082fc2937aa58b046df"
+  "sha256": "7b8a06a4343b5bbe37ad095de6d862ef027dd180c228d3308a85d07b87717a17"
 }

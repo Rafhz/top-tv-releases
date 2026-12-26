@@ -2,7 +2,7 @@
   "versionCode": 150,
   "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.2.apk",
-  "notes": "Sincronização das classificações de filmes e séries com o Top Adm oficial instalado no mesmo celular.",
+  "notes": "Melhorias nas classificações indicativas de filmes e séries. Você continua usando apenas o Top TV, com o mesmo login de sempre.",
   "force": false,
   "sha256": "a02071d3c083d944fcad7e5204c01965b896d36f3a43ecc7e9c540696e03bb52"
 }

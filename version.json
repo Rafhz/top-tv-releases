@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "1.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.0.apk",
-  "notes": "Novo ícone, perfil renovado e destaques que carregam mais rápido. Filmes e séries agora têm capas nos Favoritos e avanço por toque duplo. Você também pode transmitir para TVs compatíveis.",
+  "versionCode": 150,
+  "versionName": "1.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.2.apk",
+  "notes": "Sincronização das classificações de filmes e séries com o Top Adm oficial instalado no mesmo celular.",
   "force": false,
-  "sha256": "7b8a06a4343b5bbe37ad095de6d862ef027dd180c228d3308a85d07b87717a17"
+  "sha256": "a02071d3c083d944fcad7e5204c01965b896d36f3a43ecc7e9c540696e03bb52"
 }

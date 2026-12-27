@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "1.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.5.apk",
-  "notes": "O Top TV ganhou fundo grafite e um degradê de azul a ciano nos botões e destaques.",
+  "versionCode": 156,
+  "versionName": "1.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.8.apk",
+  "notes": "Novo ícone azul do Top TV e texto branco nos dados do Perfil e nos botões de reprodução de filmes e séries.",
   "force": false,
-  "sha256": "0ae8f9dcb34c96301bacfbc3100d088007d9be45b985ad39da3442cea84df47f"
+  "sha256": "1287dd49af852a53a981f2e31c4e7a87886b33844920f912666a574125d5da83"
 }

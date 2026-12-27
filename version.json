@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "1.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.4.apk",
-  "notes": "Corrigimos o desaparecimento da pasta UHD quando os canais também aparecem em outras categorias. Agora você pode procurar canais pelo nome da pasta.",
+  "versionCode": 153,
+  "versionName": "1.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.5.apk",
+  "notes": "O Top TV ganhou fundo grafite e um degradê de azul a ciano nos botões e destaques.",
   "force": false,
-  "sha256": "e58bb867e84c1505baab19c0625bdaec9b431cbfac137269bbabcdc6ab9e9f39"
+  "sha256": "0ae8f9dcb34c96301bacfbc3100d088007d9be45b985ad39da3442cea84df47f"
 }

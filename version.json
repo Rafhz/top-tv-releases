@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.2.apk",
-  "notes": "Melhorias nas classificações indicativas de filmes e séries. Você continua usando apenas o Top TV, com o mesmo login de sempre.",
+  "versionCode": 151,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.3.apk",
+  "notes": "Classificação indicativa disponível para mais 15.178 filmes e 4.037 séries. As faixas aparecem nas capas e nas fichas dos conteúdos.",
   "force": false,
-  "sha256": "a02071d3c083d944fcad7e5204c01965b896d36f3a43ecc7e9c540696e03bb52"
+  "sha256": "1f64c0dd87639f75d54a16c9af2c07d12a1d51ec8ff79977e3e3cea0142068de"
 }

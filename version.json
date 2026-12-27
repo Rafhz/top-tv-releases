@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.3.apk",
-  "notes": "Classificação indicativa disponível para mais 15.178 filmes e 4.037 séries. As faixas aparecem nas capas e nas fichas dos conteúdos.",
+  "versionCode": 152,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-tv-releases/main/TopTV-v1.0.4.apk",
+  "notes": "Corrigimos o desaparecimento da pasta UHD quando os canais também aparecem em outras categorias. Agora você pode procurar canais pelo nome da pasta.",
   "force": false,
-  "sha256": "1f64c0dd87639f75d54a16c9af2c07d12a1d51ec8ff79977e3e3cea0142068de"
+  "sha256": "e58bb867e84c1505baab19c0625bdaec9b431cbfac137269bbabcdc6ab9e9f39"
 }
